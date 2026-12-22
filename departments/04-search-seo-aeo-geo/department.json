@@ -1,0 +1,110 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "04-search-seo-aeo-geo",
+  "departmentName": "Search, SEO, AEO, and GEO",
+  "mission": "Audit organic visibility, technical readiness, answer-engine visibility, content gaps, and Search reporting.",
+  "functionalLead": "Search Growth Manager",
+  "reporting": "Search Growth Manager reports functionally to Studio Orchestrator. Client Delivery controls client scope and deadlines. Client Reporting & Delivery Coordinator stays with Search during the pilot.",
+  "activation": "Existing Search pilot. Use the original Search package and its test cases.",
+  "adapterType": "hermes_local",
+  "agentCount": 6,
+  "agents": [
+    {
+      "slug": "search-growth-manager",
+      "name": "Search Growth Manager",
+      "department": "Search / SEO-AEO-GEO",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator (functional reporting); Client Delivery Manager coordinates client scope and deadlines",
+      "activation": "search-pilot",
+      "entryFile": "roles/search-growth-manager/AGENTS.md",
+      "supportingFile": "roles/search-growth-manager/SOUL.md",
+      "skillSlug": "search-growth-manager",
+      "skillFile": "skills/search-growth-manager/SKILL.md",
+      "desiredSkills": [
+        "search-growth-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "organic-search-analyst",
+      "name": "Organic Search Auditor & Analyst",
+      "department": "Search / SEO-AEO-GEO",
+      "agentType": "specialist",
+      "reportsTo": "Search Growth Manager",
+      "activation": "search-pilot",
+      "entryFile": "roles/organic-search-analyst/AGENTS.md",
+      "supportingFile": "roles/organic-search-analyst/SOUL.md",
+      "skillSlug": "organic-search-analyst",
+      "skillFile": "skills/organic-search-analyst/SKILL.md",
+      "desiredSkills": [
+        "organic-search-analyst"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "technical-search-specialist",
+      "name": "Technical SEO & Site Readiness Auditor",
+      "department": "Search / SEO-AEO-GEO",
+      "agentType": "specialist",
+      "reportsTo": "Search Growth Manager",
+      "activation": "search-pilot",
+      "entryFile": "roles/technical-search-specialist/AGENTS.md",
+      "supportingFile": "roles/technical-search-specialist/SOUL.md",
+      "skillSlug": "technical-search-specialist",
+      "skillFile": "skills/technical-search-specialist/SKILL.md",
+      "desiredSkills": [
+        "technical-search-specialist"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "ai-visibility-analyst",
+      "name": "AEO/GEO Visibility Auditor",
+      "department": "Search / SEO-AEO-GEO",
+      "agentType": "specialist",
+      "reportsTo": "Search Growth Manager",
+      "activation": "search-pilot",
+      "entryFile": "roles/ai-visibility-analyst/AGENTS.md",
+      "supportingFile": "roles/ai-visibility-analyst/SOUL.md",
+      "skillSlug": "ai-visibility-analyst",
+      "skillFile": "skills/ai-visibility-analyst/SKILL.md",
+      "desiredSkills": [
+        "ai-visibility-analyst"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "search-content-strategist",
+      "name": "Content Gap & On-Page Strategist",
+      "department": "Search / SEO-AEO-GEO",
+      "agentType": "specialist",
+      "reportsTo": "Search Growth Manager",
+      "activation": "search-pilot",
+      "entryFile": "roles/search-content-strategist/AGENTS.md",
+      "supportingFile": "roles/search-content-strategist/SOUL.md",
+      "skillSlug": "search-content-strategist",
+      "skillFile": "skills/search-content-strategist/SKILL.md",
+      "desiredSkills": [
+        "search-content-strategist"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "client-reporting-delivery-coordinator",
+      "name": "Client Reporting & Delivery Coordinator",
+      "department": "Client Delivery / Search pilot",
+      "agentType": "specialist",
+      "reportsTo": "Search Growth Manager during Search pilot; transition to Client Delivery Manager only when shared reporting becomes recurring",
+      "activation": "search-pilot",
+      "entryFile": "roles/client-reporting-delivery-coordinator/AGENTS.md",
+      "supportingFile": "roles/client-reporting-delivery-coordinator/SOUL.md",
+      "skillSlug": "client-reporting-delivery-coordinator",
+      "skillFile": "skills/client-reporting-delivery-coordinator/SKILL.md",
+      "desiredSkills": [
+        "client-reporting-delivery-coordinator"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

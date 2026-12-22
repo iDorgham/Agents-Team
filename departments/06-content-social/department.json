@@ -1,0 +1,78 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "06-content-social",
+  "departmentName": "Content and social",
+  "mission": "Turn approved objectives and evidence into platform-specific content plans, drafts, calendars, and community triage.",
+  "functionalLead": "Content & Social Manager",
+  "reporting": "Content and social specialists report to Content & Social Manager; manager reports to Studio Orchestrator.",
+  "activation": "Activate for a scoped campaign; keep publishing and community work draft-only at first.",
+  "adapterType": "hermes_local",
+  "agentCount": 4,
+  "agents": [
+    {
+      "slug": "content-social-manager",
+      "name": "Content & Social Manager",
+      "department": "Content & Social",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "phase-2",
+      "entryFile": "roles/content-social-manager/AGENTS.md",
+      "supportingFile": "roles/content-social-manager/SOUL.md",
+      "skillSlug": "content-social-manager",
+      "skillFile": "skills/content-social-manager/SKILL.md",
+      "desiredSkills": [
+        "content-social-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "content-script-studio",
+      "name": "Content & Script Studio Bot",
+      "department": "Content & Social",
+      "agentType": "specialist",
+      "reportsTo": "Content & Social Manager",
+      "activation": "phase-2",
+      "entryFile": "roles/content-script-studio/AGENTS.md",
+      "supportingFile": "roles/content-script-studio/SOUL.md",
+      "skillSlug": "content-script-studio",
+      "skillFile": "skills/content-script-studio/SKILL.md",
+      "desiredSkills": [
+        "content-script-studio"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "social-publishing-calendar",
+      "name": "Social Publishing & Calendar Bot",
+      "department": "Content & Social",
+      "agentType": "specialist",
+      "reportsTo": "Content & Social Manager",
+      "activation": "phase-2; draft-only",
+      "entryFile": "roles/social-publishing-calendar/AGENTS.md",
+      "supportingFile": "roles/social-publishing-calendar/SOUL.md",
+      "skillSlug": "social-publishing-calendar",
+      "skillFile": "skills/social-publishing-calendar/SKILL.md",
+      "desiredSkills": [
+        "social-publishing-calendar"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "community-care",
+      "name": "Community & Care Bot",
+      "department": "Content & Social",
+      "agentType": "specialist",
+      "reportsTo": "Content & Social Manager",
+      "activation": "phase-2; triage/drafts only",
+      "entryFile": "roles/community-care/AGENTS.md",
+      "supportingFile": "roles/community-care/SOUL.md",
+      "skillSlug": "community-care",
+      "skillFile": "skills/community-care/SKILL.md",
+      "desiredSkills": [
+        "community-care"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

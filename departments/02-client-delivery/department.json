@@ -1,0 +1,30 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "02-client-delivery",
+  "departmentName": "Client delivery",
+  "mission": "Own client intake, project scope, deadlines, coordination, and complete delivery.",
+  "functionalLead": "Client Delivery Manager",
+  "reporting": "Reports to Studio Orchestrator for agency operations; coordinates client work across functional managers.",
+  "activation": "Foundation. Create the client project and parent brief before assigning specialist work.",
+  "adapterType": "hermes_local",
+  "agentCount": 1,
+  "agents": [
+    {
+      "slug": "client-delivery-manager",
+      "name": "Client Delivery Manager",
+      "department": "Client Delivery",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "foundation",
+      "entryFile": "roles/client-delivery-manager/AGENTS.md",
+      "supportingFile": "roles/client-delivery-manager/SOUL.md",
+      "skillSlug": "client-delivery-manager",
+      "skillFile": "skills/client-delivery-manager/SKILL.md",
+      "desiredSkills": [
+        "client-delivery-manager"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

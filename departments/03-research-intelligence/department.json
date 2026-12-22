@@ -1,0 +1,62 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "03-research-intelligence",
+  "departmentName": "Research and intelligence",
+  "mission": "Provide cited audience, category, competitor, trend, and social-signal evidence for client decisions.",
+  "functionalLead": "Research & Intelligence Manager",
+  "reporting": "Research specialists report to Research & Intelligence Manager; manager reports to Studio Orchestrator.",
+  "activation": "Activate for a scoped campaign or recurring client research need.",
+  "adapterType": "hermes_local",
+  "agentCount": 3,
+  "agents": [
+    {
+      "slug": "research-intelligence-manager",
+      "name": "Research & Intelligence Manager",
+      "department": "Research & Intelligence",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "phase-2",
+      "entryFile": "roles/research-intelligence-manager/AGENTS.md",
+      "supportingFile": "roles/research-intelligence-manager/SOUL.md",
+      "skillSlug": "research-intelligence-manager",
+      "skillFile": "skills/research-intelligence-manager/SKILL.md",
+      "desiredSkills": [
+        "research-intelligence-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "market-competitor-research",
+      "name": "Market & Competitor Research Bot",
+      "department": "Research & Intelligence",
+      "agentType": "specialist",
+      "reportsTo": "Research & Intelligence Manager",
+      "activation": "phase-2",
+      "entryFile": "roles/market-competitor-research/AGENTS.md",
+      "supportingFile": "roles/market-competitor-research/SOUL.md",
+      "skillSlug": "market-competitor-research",
+      "skillFile": "skills/market-competitor-research/SKILL.md",
+      "desiredSkills": [
+        "market-competitor-research"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "social-listening-trend",
+      "name": "Social Listening & Trend Bot",
+      "department": "Research & Intelligence",
+      "agentType": "specialist",
+      "reportsTo": "Research & Intelligence Manager",
+      "activation": "phase-2",
+      "entryFile": "roles/social-listening-trend/AGENTS.md",
+      "supportingFile": "roles/social-listening-trend/SOUL.md",
+      "skillSlug": "social-listening-trend",
+      "skillFile": "skills/social-listening-trend/SKILL.md",
+      "desiredSkills": [
+        "social-listening-trend"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "01-agency-governance",
+  "departmentName": "Agency governance and quality",
+  "mission": "Route agency work, maintain shared action boundaries, and provide independent quality review.",
+  "functionalLead": "Studio Orchestrator",
+  "reporting": "Studio Orchestrator reports to Dorgham; Independent QA Reviewer reports directly to Dorgham; Brand & Compliance Guardrail is a cross-team control.",
+  "activation": "Foundation. Keep the Independent QA Reviewer outside the delivery chain.",
+  "adapterType": "hermes_local",
+  "agentCount": 3,
+  "agents": [
+    {
+      "slug": "studio-orchestrator",
+      "name": "Studio Orchestrator",
+      "department": "Agency Governance",
+      "agentType": "manager",
+      "reportsTo": "Dorgham (human owner)",
+      "activation": "foundation",
+      "entryFile": "roles/studio-orchestrator/AGENTS.md",
+      "supportingFile": "roles/studio-orchestrator/SOUL.md",
+      "skillSlug": "studio-orchestrator",
+      "skillFile": "skills/studio-orchestrator/SKILL.md",
+      "desiredSkills": [
+        "studio-orchestrator"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "brand-compliance-guardrail",
+      "name": "Brand & Compliance Guardrail Bot",
+      "department": "Agency Governance",
+      "agentType": "cross-team control",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "foundation",
+      "entryFile": "roles/brand-compliance-guardrail/AGENTS.md",
+      "supportingFile": "roles/brand-compliance-guardrail/SOUL.md",
+      "skillSlug": "brand-compliance-guardrail",
+      "skillFile": "skills/brand-compliance-guardrail/SKILL.md",
+      "desiredSkills": [
+        "brand-compliance-guardrail"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "independent-qa-reviewer",
+      "name": "Independent QA Reviewer",
+      "department": "Agency Governance",
+      "agentType": "independent reviewer",
+      "reportsTo": "Dorgham (human owner)",
+      "activation": "foundation",
+      "entryFile": "roles/independent-qa-reviewer/AGENTS.md",
+      "supportingFile": "roles/independent-qa-reviewer/SOUL.md",
+      "skillSlug": "independent-qa-reviewer",
+      "skillFile": "skills/independent-qa-reviewer/SKILL.md",
+      "desiredSkills": [
+        "independent-qa-reviewer"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

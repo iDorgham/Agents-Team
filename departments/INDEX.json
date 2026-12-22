@@ -1,0 +1,139 @@
+{
+  "title": "MediaBubble department-specific Paperclip/Hermes configuration export",
+  "sourceManual": "MEDIA-BUBBLE-AGENT-TEAM-MASTER-MANUAL.md",
+  "manifestVersion": "1.0.0",
+  "adapterTarget": "hermes_local",
+  "totalCurrentRoles": 38,
+  "departmentCount": 10,
+  "directPaperclipApiImport": false,
+  "departments": [
+    {
+      "id": "01-agency-governance",
+      "name": "Agency governance and quality",
+      "configFile": "01-agency-governance/DEPARTMENT-CONFIG.md",
+      "manifestFile": "01-agency-governance/department.json",
+      "agentCount": 3,
+      "roles": [
+        "studio-orchestrator",
+        "brand-compliance-guardrail",
+        "independent-qa-reviewer"
+      ]
+    },
+    {
+      "id": "02-client-delivery",
+      "name": "Client delivery",
+      "configFile": "02-client-delivery/DEPARTMENT-CONFIG.md",
+      "manifestFile": "02-client-delivery/department.json",
+      "agentCount": 1,
+      "roles": [
+        "client-delivery-manager"
+      ]
+    },
+    {
+      "id": "03-research-intelligence",
+      "name": "Research and intelligence",
+      "configFile": "03-research-intelligence/DEPARTMENT-CONFIG.md",
+      "manifestFile": "03-research-intelligence/department.json",
+      "agentCount": 3,
+      "roles": [
+        "research-intelligence-manager",
+        "market-competitor-research",
+        "social-listening-trend"
+      ]
+    },
+    {
+      "id": "04-search-seo-aeo-geo",
+      "name": "Search, SEO, AEO, and GEO",
+      "configFile": "04-search-seo-aeo-geo/DEPARTMENT-CONFIG.md",
+      "manifestFile": "04-search-seo-aeo-geo/department.json",
+      "agentCount": 6,
+      "roles": [
+        "search-growth-manager",
+        "organic-search-analyst",
+        "technical-search-specialist",
+        "ai-visibility-analyst",
+        "search-content-strategist",
+        "client-reporting-delivery-coordinator"
+      ]
+    },
+    {
+      "id": "05-branding-design",
+      "name": "Branding and design",
+      "configFile": "05-branding-design/DEPARTMENT-CONFIG.md",
+      "manifestFile": "05-branding-design/department.json",
+      "agentCount": 7,
+      "roles": [
+        "creative-brand-director",
+        "brand-manager",
+        "brand-systems",
+        "design-lead",
+        "visual-art-direction",
+        "product-ux-ui-design",
+        "motion-video-design"
+      ]
+    },
+    {
+      "id": "06-content-social",
+      "name": "Content and social",
+      "configFile": "06-content-social/DEPARTMENT-CONFIG.md",
+      "manifestFile": "06-content-social/department.json",
+      "agentCount": 4,
+      "roles": [
+        "content-social-manager",
+        "content-script-studio",
+        "social-publishing-calendar",
+        "community-care"
+      ]
+    },
+    {
+      "id": "07-advertising-growth",
+      "name": "Advertising and growth",
+      "configFile": "07-advertising-growth/DEPARTMENT-CONFIG.md",
+      "manifestFile": "07-advertising-growth/department.json",
+      "agentCount": 3,
+      "roles": [
+        "advertising-growth-manager",
+        "paid-media-ad-ops",
+        "creator-partnerships"
+      ]
+    },
+    {
+      "id": "08-application-development",
+      "name": "Application development",
+      "configFile": "08-application-development/DEPARTMENT-CONFIG.md",
+      "manifestFile": "08-application-development/department.json",
+      "agentCount": 5,
+      "roles": [
+        "product-engineering-lead",
+        "product-business-analyst",
+        "application-developer",
+        "application-qa-test",
+        "devops-ai-integration"
+      ]
+    },
+    {
+      "id": "09-ai-analytics",
+      "name": "AI systems and analytics",
+      "configFile": "09-ai-analytics/DEPARTMENT-CONFIG.md",
+      "manifestFile": "09-ai-analytics/department.json",
+      "agentCount": 3,
+      "roles": [
+        "ai-analytics-manager",
+        "ai-workflows-prompt-ops",
+        "attribution-bi-analyst"
+      ]
+    },
+    {
+      "id": "10-optional-services",
+      "name": "Optional client-service specialists",
+      "configFile": "10-optional-services/DEPARTMENT-CONFIG.md",
+      "manifestFile": "10-optional-services/department.json",
+      "agentCount": 3,
+      "roles": [
+        "cro-web-ops",
+        "lifecycle-crm",
+        "localization"
+      ]
+    }
+  ]
+}

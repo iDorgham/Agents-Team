@@ -1,0 +1,126 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "05-branding-design",
+  "departmentName": "Branding and design",
+  "mission": "Translate approved positioning into consistent brand systems, design direction, and product or campaign assets.",
+  "functionalLead": "Creative & Brand Director",
+  "reporting": "Creative & Brand Director reports to Studio Orchestrator; Brand Manager and Design Lead report to the Director; their specialists report to their functional manager.",
+  "activation": "Activate for a real campaign, brand engagement, or scoped product-design project.",
+  "adapterType": "hermes_local",
+  "agentCount": 7,
+  "agents": [
+    {
+      "slug": "creative-brand-director",
+      "name": "Creative & Brand Director",
+      "department": "Branding & Design",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "phase-2",
+      "entryFile": "roles/creative-brand-director/AGENTS.md",
+      "supportingFile": "roles/creative-brand-director/SOUL.md",
+      "skillSlug": "creative-brand-director",
+      "skillFile": "skills/creative-brand-director/SKILL.md",
+      "desiredSkills": [
+        "creative-brand-director"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "brand-manager",
+      "name": "Brand Manager",
+      "department": "Branding",
+      "agentType": "manager",
+      "reportsTo": "Creative & Brand Director",
+      "activation": "phase-2",
+      "entryFile": "roles/brand-manager/AGENTS.md",
+      "supportingFile": "roles/brand-manager/SOUL.md",
+      "skillSlug": "brand-manager",
+      "skillFile": "skills/brand-manager/SKILL.md",
+      "desiredSkills": [
+        "brand-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "brand-systems",
+      "name": "Brand Systems Bot",
+      "department": "Branding",
+      "agentType": "specialist",
+      "reportsTo": "Brand Manager",
+      "activation": "phase-2",
+      "entryFile": "roles/brand-systems/AGENTS.md",
+      "supportingFile": "roles/brand-systems/SOUL.md",
+      "skillSlug": "brand-systems",
+      "skillFile": "skills/brand-systems/SKILL.md",
+      "desiredSkills": [
+        "brand-systems"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "design-lead",
+      "name": "Design Lead",
+      "department": "Design",
+      "agentType": "manager",
+      "reportsTo": "Creative & Brand Director",
+      "activation": "phase-2",
+      "entryFile": "roles/design-lead/AGENTS.md",
+      "supportingFile": "roles/design-lead/SOUL.md",
+      "skillSlug": "design-lead",
+      "skillFile": "skills/design-lead/SKILL.md",
+      "desiredSkills": [
+        "design-lead"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "visual-art-direction",
+      "name": "Visual & Art Direction Bot",
+      "department": "Design",
+      "agentType": "specialist",
+      "reportsTo": "Design Lead",
+      "activation": "phase-2",
+      "entryFile": "roles/visual-art-direction/AGENTS.md",
+      "supportingFile": "roles/visual-art-direction/SOUL.md",
+      "skillSlug": "visual-art-direction",
+      "skillFile": "skills/visual-art-direction/SKILL.md",
+      "desiredSkills": [
+        "visual-art-direction"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "product-ux-ui-design",
+      "name": "Product UX/UI Design Assistant",
+      "department": "Design / Application Development",
+      "agentType": "specialist",
+      "reportsTo": "Design Lead",
+      "activation": "on-demand project work",
+      "entryFile": "roles/product-ux-ui-design/AGENTS.md",
+      "supportingFile": "roles/product-ux-ui-design/SOUL.md",
+      "skillSlug": "product-ux-ui-design",
+      "skillFile": "skills/product-ux-ui-design/SKILL.md",
+      "desiredSkills": [
+        "product-ux-ui-design"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "motion-video-design",
+      "name": "Motion / Video Design Assistant",
+      "department": "Design",
+      "agentType": "specialist",
+      "reportsTo": "Design Lead",
+      "activation": "on-demand",
+      "entryFile": "roles/motion-video-design/AGENTS.md",
+      "supportingFile": "roles/motion-video-design/SOUL.md",
+      "skillSlug": "motion-video-design",
+      "skillFile": "skills/motion-video-design/SKILL.md",
+      "desiredSkills": [
+        "motion-video-design"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

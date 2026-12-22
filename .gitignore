@@ -1,0 +1,32 @@
+# Archived binary snapshots
+archive/zips/*.zip
+
+# Live deployment receipts & local state
+scripts/paperclip-deployment-state.json
+
+# Never commit client data, credentials, or local secrets
+clients/
+secrets/
+.env
+.env.*
+*.key
+*.pem
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Dated deployment receipts (dry runs and live runs)
+scripts/receipts/
+
+# Session tool output that may contain token-shaped values (do not commit)
+.manus/
+
+# Launcher bridge local config and state
+launcher-bridge.json
+launcher-bridge.state.json
+launcher-bridge.lock

@@ -1,0 +1,62 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "10-optional-services",
+  "departmentName": "Optional client-service specialists",
+  "mission": "Provide trigger-based CRO, lifecycle/CRM, and localization support when the approved client scope requires it.",
+  "functionalLead": "Functional oversight by Studio Orchestrator until recurring demand justifies a manager.",
+  "reporting": "Current optional specialists report to Studio Orchestrator; coordinate with Client Delivery for project scope and deadlines.",
+  "activation": "On demand. Do not create a persistent department solely because a specialist exists in the target roster.",
+  "adapterType": "hermes_local",
+  "agentCount": 3,
+  "agents": [
+    {
+      "slug": "cro-web-ops",
+      "name": "CRO & Web Ops Bot",
+      "department": "Optional / Growth",
+      "agentType": "specialist",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "on-demand",
+      "entryFile": "roles/cro-web-ops/AGENTS.md",
+      "supportingFile": "roles/cro-web-ops/SOUL.md",
+      "skillSlug": "cro-web-ops",
+      "skillFile": "skills/cro-web-ops/SKILL.md",
+      "desiredSkills": [
+        "cro-web-ops"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "lifecycle-crm",
+      "name": "Lifecycle / CRM Bot",
+      "department": "Optional / Growth",
+      "agentType": "specialist",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "on-demand",
+      "entryFile": "roles/lifecycle-crm/AGENTS.md",
+      "supportingFile": "roles/lifecycle-crm/SOUL.md",
+      "skillSlug": "lifecycle-crm",
+      "skillFile": "skills/lifecycle-crm/SKILL.md",
+      "desiredSkills": [
+        "lifecycle-crm"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "localization",
+      "name": "Localization Bot",
+      "department": "Optional / Shared",
+      "agentType": "specialist",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "on-demand",
+      "entryFile": "roles/localization/AGENTS.md",
+      "supportingFile": "roles/localization/SOUL.md",
+      "skillSlug": "localization",
+      "skillFile": "skills/localization/SKILL.md",
+      "desiredSkills": [
+        "localization"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

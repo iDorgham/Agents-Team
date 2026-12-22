@@ -1,0 +1,62 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "07-advertising-growth",
+  "departmentName": "Advertising and growth",
+  "mission": "Prepare paid media plans, creative experiments, measurement, and creator partnership proposals.",
+  "functionalLead": "Advertising & Growth Manager",
+  "reporting": "Paid Media & Ad Ops and Creator & Partnerships report to Advertising & Growth Manager; manager reports to Studio Orchestrator.",
+  "activation": "Gated future activation. Require client permission, spend caps, measurement, and an execution owner first.",
+  "adapterType": "hermes_local",
+  "agentCount": 3,
+  "agents": [
+    {
+      "slug": "advertising-growth-manager",
+      "name": "Advertising & Growth Manager",
+      "department": "Advertising & Growth",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "gated-future",
+      "entryFile": "roles/advertising-growth-manager/AGENTS.md",
+      "supportingFile": "roles/advertising-growth-manager/SOUL.md",
+      "skillSlug": "advertising-growth-manager",
+      "skillFile": "skills/advertising-growth-manager/SKILL.md",
+      "desiredSkills": [
+        "advertising-growth-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "paid-media-ad-ops",
+      "name": "Paid Media & Ad Ops Bot",
+      "department": "Advertising & Growth",
+      "agentType": "specialist",
+      "reportsTo": "Advertising & Growth Manager",
+      "activation": "gated-future; proposals only",
+      "entryFile": "roles/paid-media-ad-ops/AGENTS.md",
+      "supportingFile": "roles/paid-media-ad-ops/SOUL.md",
+      "skillSlug": "paid-media-ad-ops",
+      "skillFile": "skills/paid-media-ad-ops/SKILL.md",
+      "desiredSkills": [
+        "paid-media-ad-ops"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "creator-partnerships",
+      "name": "Creator & Partnerships Bot",
+      "department": "Advertising & Growth",
+      "agentType": "specialist",
+      "reportsTo": "Advertising & Growth Manager",
+      "activation": "on-demand; human outreach approval",
+      "entryFile": "roles/creator-partnerships/AGENTS.md",
+      "supportingFile": "roles/creator-partnerships/SOUL.md",
+      "skillSlug": "creator-partnerships",
+      "skillFile": "skills/creator-partnerships/SKILL.md",
+      "desiredSkills": [
+        "creator-partnerships"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

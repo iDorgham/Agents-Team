@@ -1,0 +1,94 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "08-application-development",
+  "departmentName": "Application development",
+  "mission": "Deliver scoped software and AI integrations through requirements, design, engineering, testing, and controlled release.",
+  "functionalLead": "Product & Engineering Lead",
+  "reporting": "Application specialists report to Product & Engineering Lead; lead reports to Studio Orchestrator.",
+  "activation": "Scoped project only. Require written acceptance criteria and an isolated branch or worktree.",
+  "adapterType": "hermes_local",
+  "agentCount": 5,
+  "agents": [
+    {
+      "slug": "product-engineering-lead",
+      "name": "Product & Engineering Lead",
+      "department": "Application Development",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "scoped project",
+      "entryFile": "roles/product-engineering-lead/AGENTS.md",
+      "supportingFile": "roles/product-engineering-lead/SOUL.md",
+      "skillSlug": "product-engineering-lead",
+      "skillFile": "skills/product-engineering-lead/SKILL.md",
+      "desiredSkills": [
+        "product-engineering-lead"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "product-business-analyst",
+      "name": "Product / Business Analyst",
+      "department": "Application Development",
+      "agentType": "specialist",
+      "reportsTo": "Product & Engineering Lead",
+      "activation": "scoped project",
+      "entryFile": "roles/product-business-analyst/AGENTS.md",
+      "supportingFile": "roles/product-business-analyst/SOUL.md",
+      "skillSlug": "product-business-analyst",
+      "skillFile": "skills/product-business-analyst/SKILL.md",
+      "desiredSkills": [
+        "product-business-analyst"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "application-developer",
+      "name": "Application Developer",
+      "department": "Application Development",
+      "agentType": "specialist",
+      "reportsTo": "Product & Engineering Lead",
+      "activation": "scoped project",
+      "entryFile": "roles/application-developer/AGENTS.md",
+      "supportingFile": "roles/application-developer/SOUL.md",
+      "skillSlug": "application-developer",
+      "skillFile": "skills/application-developer/SKILL.md",
+      "desiredSkills": [
+        "application-developer"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "application-qa-test",
+      "name": "Application QA / Test Agent",
+      "department": "Application Development",
+      "agentType": "specialist",
+      "reportsTo": "Product & Engineering Lead",
+      "activation": "scoped project",
+      "entryFile": "roles/application-qa-test/AGENTS.md",
+      "supportingFile": "roles/application-qa-test/SOUL.md",
+      "skillSlug": "application-qa-test",
+      "skillFile": "skills/application-qa-test/SKILL.md",
+      "desiredSkills": [
+        "application-qa-test"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "devops-ai-integration",
+      "name": "DevOps / AI Integration Specialist",
+      "department": "Application Development",
+      "agentType": "specialist",
+      "reportsTo": "Product & Engineering Lead",
+      "activation": "on-demand",
+      "entryFile": "roles/devops-ai-integration/AGENTS.md",
+      "supportingFile": "roles/devops-ai-integration/SOUL.md",
+      "skillSlug": "devops-ai-integration",
+      "skillFile": "skills/devops-ai-integration/SKILL.md",
+      "desiredSkills": [
+        "devops-ai-integration"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

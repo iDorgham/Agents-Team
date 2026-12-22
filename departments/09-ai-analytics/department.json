@@ -1,0 +1,62 @@
+{
+  "manifestType": "MediaBubble department planning configuration; not a direct Paperclip API import payload",
+  "version": "1.0.0",
+  "departmentId": "09-ai-analytics",
+  "departmentName": "AI systems and analytics",
+  "mission": "Support internal agent reliability and client marketing measurement while keeping their data and decisions separate.",
+  "functionalLead": "AI & Analytics Manager",
+  "reporting": "AI Workflows & Prompt Ops and Attribution & BI Analyst report to AI & Analytics Manager; manager reports to Studio Orchestrator.",
+  "activation": "Shared support. Use read-only or least-privilege data access and approved metric definitions.",
+  "adapterType": "hermes_local",
+  "agentCount": 3,
+  "agents": [
+    {
+      "slug": "ai-analytics-manager",
+      "name": "AI & Analytics Manager",
+      "department": "AI & Analytics",
+      "agentType": "manager",
+      "reportsTo": "Studio Orchestrator",
+      "activation": "shared support",
+      "entryFile": "roles/ai-analytics-manager/AGENTS.md",
+      "supportingFile": "roles/ai-analytics-manager/SOUL.md",
+      "skillSlug": "ai-analytics-manager",
+      "skillFile": "skills/ai-analytics-manager/SKILL.md",
+      "desiredSkills": [
+        "ai-analytics-manager"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "ai-workflows-prompt-ops",
+      "name": "AI Workflows & Prompt Ops Bot",
+      "department": "AI & Analytics",
+      "agentType": "specialist",
+      "reportsTo": "AI & Analytics Manager",
+      "activation": "shared support; propose changes only",
+      "entryFile": "roles/ai-workflows-prompt-ops/AGENTS.md",
+      "supportingFile": "roles/ai-workflows-prompt-ops/SOUL.md",
+      "skillSlug": "ai-workflows-prompt-ops",
+      "skillFile": "skills/ai-workflows-prompt-ops/SKILL.md",
+      "desiredSkills": [
+        "ai-workflows-prompt-ops"
+      ],
+      "adapterType": "hermes_local"
+    },
+    {
+      "slug": "attribution-bi-analyst",
+      "name": "Attribution & BI Analyst Bot",
+      "department": "AI & Analytics",
+      "agentType": "specialist",
+      "reportsTo": "AI & Analytics Manager",
+      "activation": "shared support",
+      "entryFile": "roles/attribution-bi-analyst/AGENTS.md",
+      "supportingFile": "roles/attribution-bi-analyst/SOUL.md",
+      "skillSlug": "attribution-bi-analyst",
+      "skillFile": "skills/attribution-bi-analyst/SKILL.md",
+      "desiredSkills": [
+        "attribution-bi-analyst"
+      ],
+      "adapterType": "hermes_local"
+    }
+  ]
+}

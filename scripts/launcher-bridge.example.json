@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "launcherUrl": "https://launcher.example.com",
+  "paperclipUrl": "http://127.0.0.1:3100",
+  "companyId": "PAPERCLIP-COMPANY-ID",
+  "clients": {
+    "LAUNCHER-CLIENT-ID": "PAPERCLIP-PROJECT-ID"
+  },
+  "roles": {
+    "content-script-studio": "PAPERCLIP-AGENT-ID",
+    "independent-qa-reviewer": "PAPERCLIP-AGENT-ID"
+  },
+  "maxNewTasksPerDay": 5
+}

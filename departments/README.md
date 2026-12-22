@@ -4,6 +4,8 @@ This export splits the master manual into ten department packages. It contains t
 
 ## Structure
 
+Each role owns its handoff under `skills/<slug>/templates/`. Use the [handoff contract](../docs/02-skills-and-templates/HANDOFF-CONTRACT.md) and keep inline examples and reference copies synchronized. From the project root run `python scripts/validate-department-packages.py` before packaging. This local check makes no network requests.
+
 Each department folder contains `DEPARTMENT-CONFIG.md`, `department.json`, `roles/<agent-slug>/AGENTS.md`, `roles/<agent-slug>/SOUL.md`, and `skills/<skill-slug>/SKILL.md`. A compact department-specific operating overlay and the shared operating rules are prepended to each exported AGENTS file. Original SOUL and SKILL file content is preserved. The role metadata includes manager, reporting line, activation guidance, and skill slug.
 
 The JSON files are planning/index configuration, not a Paperclip API import payload. Use Paperclip’s company Skills library to import the `skills/` folders, create agents in reporting order, use each role’s `AGENTS.md` and `SOUL.md`, and assign only the matching skill. Paperclip’s built-in `hermes_local` adapter remains the runtime target.

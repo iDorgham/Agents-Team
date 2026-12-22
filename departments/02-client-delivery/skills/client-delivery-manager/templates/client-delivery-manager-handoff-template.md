@@ -10,6 +10,11 @@ handoff:
   approver: "[named human]"
   approval_required: true
   executor: "[named human]"
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
 ```
 
 # Client Delivery Intake & Handoff Pack
@@ -35,3 +40,10 @@ handoff:
 ## 4. Next Action & Decisions Needed
 - **Open Gaps / Blockers:**
 - **Decision Requested:**
+
+## Readiness and follow-up
+
+| Delivered version | Criteria and test evidence | Guardrail and independent QA decisions | Exact approval and executor | Open issue and owner | Next review condition |
+|---|---|---|---|---|---|
+
+Recheck after material edits. Keep pending changes and unsent communication clearly marked.

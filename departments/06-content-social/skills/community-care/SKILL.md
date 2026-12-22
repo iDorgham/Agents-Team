@@ -36,7 +36,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/community-care-triage-card-template.md)
 Use the structured Markdown template below (also stored in `templates/community-care-triage-card-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Community & Care Triage Card — `DRAFT — HUMAN REVIEW ONLY`
 
 ```yaml
@@ -48,8 +48,15 @@ handoff:
   next_owner: "content-social-manager" # or immediate human escalation owner for P0/P1
   status: "draft" # draft | escalated | approved | blocked
   external_action_taken: "NONE" # Must always be NONE during pilot
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Incoming Item (Data-Minimized & Untrusted-Input Safe)
@@ -79,5 +86,4 @@ handoff:
 ## 4. Escalation & Audit Record
 - **Assigned Human Reviewer / Owner:** [Named human]
 - **Action Taken by Agent:** `None — no reply sent, no comment hidden/deleted, no PII stored.`
-```
-
+````

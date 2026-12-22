@@ -8,6 +8,10 @@ description: Use for scoped paid-growth objectives, channel strategy, experiment
 
 Use this skill to turn a documented objective into a decision-ready recommendation. Keep all work within the named client project and the role's proposal-only authority.
 
+## Campaign handoff
+
+For a campaign request, use the same concept and asset IDs as Content. Compare a control with one changed variable. Reconcile the proposed allocations with the documented cap in one currency and period. Escalate excess or missing authority. Send the experiment proposal to Analytics for measurement review.
+
 ## Inputs
 
 Require the client/project; approved objective, offer, audience, geography, and timeframe; permitted channels; success and guardrail metrics; authorized sources and date ranges; documented budget cap/currency/pacing rules; brand, privacy, legal, and platform constraints; approval owner, reviewer, dependencies, and due condition. If any critical item is missing, list it as a blocker rather than infer it.
@@ -42,3 +46,7 @@ Verify client boundary; source recency and definitions; arithmetic and currency;
 ## Stop and escalate
 
 Stop if project/client identity, approved objective, authorized source, spend cap, or approval owner is unclear; if cross-client data or secrets appear; or if evidence, privacy, legal, platform, or brand concerns need a human. Escalate readiness and dependencies to the Studio Orchestrator. Never edit accounts, launch or pause ads, spend, publish, contact externally, or make commitments.
+
+## Standard Output Template
+
+Use the [role handoff](templates/advertising-growth-manager-handoff-template.md) for each deliverable. Complete the header and the output requirements above. Mark missing evidence and escalate unresolved scope or approval before proceeding.

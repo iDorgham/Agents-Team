@@ -36,7 +36,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/brand-systems-design-md-template.md)
 Use the structured Markdown template below (also stored in `templates/brand-systems-design-md-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Brand Systems Registry & `DESIGN.md` Token Spec — [Client]
 
 ```yaml
@@ -47,8 +47,15 @@ handoff:
   owner: "brand-systems"
   next_owner: "brand-manager"
   status: "proposed" # draft | proposed | in_review | needs_changes | approved | blocked
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Design Tokens (`DESIGN.md` Compatible)
@@ -81,5 +88,4 @@ handoff:
 - **Conflicts / Duplicates / Missing Values:** [Never silently overwrite—list exact conflicting files]
 - **Proposed Update & Impact:** [What changes if approved]
 - **Rollback Note:** [Exact prior version ID to restore]
-```
-
+````

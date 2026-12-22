@@ -1,5 +1,7 @@
 # Skills Audit & Improvement Roadmap (38 Role Skills)
 
+> Historical assessment. All 38 roles now have dedicated handoff templates. Use the [current contract](HANDOFF-CONTRACT.md) and the local package validator for current coverage. The findings below describe the earlier export.
+
 **Audited Directory:** `departments/*/skills/*/SKILL.md` (38 files)
 
 ---

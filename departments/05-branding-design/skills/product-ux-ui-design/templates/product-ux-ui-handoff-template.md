@@ -9,8 +9,15 @@ handoff:
   next_owner: "design-lead" # then product-engineering-lead (T3 Code)
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   requirements_ref: "[Product BA Story ID]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. User Goal, Evidence vs. Hypotheses
@@ -41,3 +48,6 @@ handoff:
 
 - **Engineering Contact:** `product-engineering-lead`
 - **Open Decisions:** [List unresolved product/tech questions]
+
+## Website scope
+When relevant, attach the sitemap version, page IDs, locale review and approved direction reference. Connect each page to its engineering test.

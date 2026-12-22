@@ -6,6 +6,12 @@ description: "Use when capturing client intake, scope, due dates, handoffs, deli
 
 # Client Delivery Manager workflow
 
+## Changes, delivery and support
+
+Use the [change request](templates/change-request-template.md) for a proposed change to scope, schedule or acceptance criteria. Compare it with the last approved version and ask the functional manager to assess impact. Keep the current scope in effect while a decision is pending. Record the named human's decision in Launcher before proposing a revised baseline. A revision within scope stays on the existing deliverable and follows the shared review limit.
+
+After delivery use the [support follow-up](templates/support-follow-up-template.md) for a reported issue or scheduled service review. Confirm delivery evidence and the supported scope. Classify the request as an in-scope defect, a question, a recurring review or a new scope request. Route defects to the functional owner with reproduction evidence supplied by the requester. Route new scope to the change process. Escalate suspected privacy incidents, safety concerns or urgent service blockers promptly to the human owner. Track the next owner and due condition until acceptance or an explicit handoff. Prepare any update as an unsent draft.
+
 ## Use this skill for
 Structuring client requests, coordinating delivery, tracking scope and due conditions, and assembling handoffs. Do not use it for external communication execution or decisions outside recorded authority.
 
@@ -21,7 +27,7 @@ Confirm the client/project; request and objective; authorized sources and access
 6. Assemble a delivery record. Draft client communication only when useful and label it “unsent draft.”
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Client/project; objective; scope and exclusions
 - Deliverables, format, acceptance criteria, and owner
 - Due condition, milestones, dependencies, and blockers

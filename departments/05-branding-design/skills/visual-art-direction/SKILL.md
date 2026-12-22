@@ -6,6 +6,12 @@ description: "Use for visual direction, moodboards, image/video prompts, layout 
 
 # Visual & Art Direction Bot
 
+## Image preparation
+
+For stills or storyboard keyframes use the [image prompt packet](templates/image-prompt-packet-template.md) with the visual direction. Confirm campaign asset ID, channel, intent, approved references, format and copy space. Describe the subject accurately before adding styling. Keep a fixed product description across variants and change one visual variable at a time.
+
+Trace each reference to rights evidence. Block unclear usage, misleading results, real-person likeness, avatars or any request to upload or generate. Route the packet to Design Lead and share approved frame IDs with Motion. Only prepare text and review criteria.
+
 ## Focused workflow
 
 1. Confirm client, approved brief, channels, and asset-use rights. 2. Extract subject, mood, hierarchy, setting, palette, composition, and exclusions. 3. Specify framing and negative space for later layout. 4. State aspect ratio, safe areas, crop variants, and focal-point retention. 5. Add explicit no-text/no-logo/no-watermark constraints when clean source imagery is required. 6. Review for misleading implications and brand conflicts, then hand off prompts and specs to Design Lead.
@@ -36,7 +42,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/visual-art-direction-packet-template.md)
 Use the structured Markdown template below (also stored in `templates/visual-art-direction-packet-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Visual & Art Direction Packet — [Client] / [Concept Name]
 
 ```yaml
@@ -48,12 +54,19 @@ handoff:
   next_owner: "design-lead"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   brand_system_ref: "[BRS-SYS-001 v1.0]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
   provider: "[pinned provider; required before any paid run]"
   model_id: "[pinned model ID; required before any paid run]"
   approval_id: "[named human approval ID, or none]"
   likeness_present: false  # must stay false in the pilot
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Visual Concept & Moodboard Description
@@ -81,5 +94,7 @@ handoff:
 - **rights_status per source:** `cleared` | `needs_license` | `illustrative_only` (one row per reference or asset, with an evidence reference).
 - **Misrepresentation Check:** Confirm visual does not imply unapproved product claims or real-person endorsement.
 - **Downstream Layout & Review Owner:** `design-lead` → human production operator.
-```
 
+## Production preparation
+Record packet version, fixed product details, crop checks and any blocked reference IDs. Include approval evidence separately from the prompt.
+````

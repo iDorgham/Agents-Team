@@ -13,6 +13,16 @@
 
 ## 2. Stage map
 
+### Offline preparation
+
+Use the [image packet](../../departments/05-branding-design/skills/visual-art-direction/templates/image-prompt-packet-template.md) and [shot list](../../departments/05-branding-design/skills/motion-video-design/templates/video-shot-list-template.md) for the selected concept. Match the script version and asset IDs before review.
+
+1. Prepare a [rights record](../02-skills-and-templates/media/rights-record-template.md) for every input before approval. Only cleared sources within scope may advance. Recheck the outputs at stage 8.
+2. Draft the [job specification](../02-skills-and-templates/media/media-job-spec-template.md). Leave unverified provider, pricing or approval fields unset and the job blocked. No submissions are part of this workflow.
+3. Reserve the [asset manifest](../02-skills-and-templates/media/asset-manifest-template.md) for a future authorized output. Keep job, creative and publication approvals separate.
+
+These forms document decisions. There is no automated enforcement or generation service here.
+
 | Stage | Owner | Input | Output | Status |
 |---|---|---|---|---|
 | 1. Brief intake | Client Delivery Manager | Client brief | `media_brief` | Proposed (form) |
@@ -35,7 +45,7 @@ Revision cap: two `needs_changes` results from Brand & Compliance or QA stop aut
 |---|---|---|
 | `job_id` | yes | Unique per run |
 | `client_project` | yes | One client per job |
-| `approval_id` | yes for paid jobs | Refuse to run without it |
+| `approval_id` | yes for paid or external jobs | Refuse to run without it |
 | `provider` | yes | Pinned name; `auto` is refused |
 | `model_id` | yes | Pinned model ID |
 | `modality` | yes | `image`, `video` or `audio` |

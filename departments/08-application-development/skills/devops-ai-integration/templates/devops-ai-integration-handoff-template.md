@@ -11,6 +11,13 @@ handoff:
   source_ref: "[Authorized source/evidence reference(s) and version/date, or unknown]"
   approver: "[Named human approver or unknown]"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Scope & Environment
@@ -142,3 +149,6 @@ If no defensible source or workload basis is available, state `unknown` and list
 **Prepared by / date:** [ ]
 
 **Approval evidence reference (if applicable):** [ ]
+
+## AI-service design reference
+Record assessment version, interface contract, acceptance checks, fallback owner and release prerequisites.

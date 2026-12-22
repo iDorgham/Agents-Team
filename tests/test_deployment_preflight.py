@@ -6,6 +6,8 @@ import importlib.util
 import io
 import json
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import threading
@@ -119,6 +121,9 @@ class LiveDryRunTests(unittest.TestCase):
             base,  # no provider, no model
             base + ["--provider", "auto", "--model", "test-model"],  # 'auto' refused
             base + ["--provider", "test-provider"],  # model missing
+            base + ["--provider", "test-provider", "--model", " AuTo "],
+            base + ["--provider", "test-provider", "--model", "   "],
+            base + ["--provider", "  ", "--model", "test-model"],
         ]
         for argv in cases:
             with self.subTest(argv=argv[1:]):
@@ -127,6 +132,22 @@ class LiveDryRunTests(unittest.TestCase):
                     with self.assertRaises(SystemExit) as raised:
                         deployer.main()
                 self.assertEqual(raised.exception.code, 2)
+
+    @unittest.skipUnless(shutil.which("pwsh"), "PowerShell 7 unavailable")
+    def test_powershell_rejects_unpinned_settings_before_receipt(self):
+        with tempfile.TemporaryDirectory() as folder:
+            receipt = Path(folder) / "unexpected.json"
+            for provider, model, field in (("p", " AuTo ", "Model"), ("p", " ", "Model"),
+                                           (" AUTO ", "m", "Provider"), (" ", "m", "Provider")):
+                with self.subTest(provider=provider, model=model):
+                    result = subprocess.run(
+                        ["pwsh", "-NoProfile", "-NonInteractive", "-File", str(SCRIPT_PATH.with_suffix(".ps1")),
+                         "-DryRun", "-Provider", provider, "-Model", model, "-StateFile", str(receipt)],
+                        capture_output=True, timeout=30, cwd=ROOT,
+                    )
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn(f"-{field} is required".encode(), result.stderr)
+                    self.assertFalse(receipt.exists())
 
     def test_managed_skill_create_uploads_every_markdown_package_file(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -219,7 +240,8 @@ class PayloadCompatibilityTests(unittest.TestCase):
 
     def test_powershell_deployer_uses_the_same_roles_and_icons(self):
         script = (ROOT / "scripts" / "deploy-paperclip-departments.ps1").read_text(encoding="utf-8-sig")
-        for name, expected in (("PaperclipRoles", deployer.PAPERCLIP_ROLE_BY_SLUG), ("RoleIcons", deployer.ROLE_ICONS)):
+        for name, expected in (("PaperclipRoles", deployer.PAPERCLIP_ROLE_BY_SLUG),
+                               ("RoleIcons", deployer.ROLE_ICONS), ("RoleToolsets", deployer.ROLE_TOOLSETS)):
             block = script.split(f"${name} = @{{", 1)[1].split("}", 1)[0]
             self.assertEqual(dict(re.findall(r'"([^"]+)"\s*=\s*"([^"]+)"', block)), expected, name)
         self.assertIn("mediabubbleSlug", script)

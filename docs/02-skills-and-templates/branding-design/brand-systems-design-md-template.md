@@ -8,8 +8,15 @@ handoff:
   owner: "brand-systems"
   next_owner: "brand-manager"
   status: "proposed" # draft | proposed | in_review | needs_changes | approved | blocked
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Design Tokens (`DESIGN.md` Compatible)

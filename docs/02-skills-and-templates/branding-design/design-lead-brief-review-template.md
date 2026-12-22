@@ -9,8 +9,15 @@ handoff:
   next_owner: "creative-brand-director"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   brand_system_ref: "[BRS-SYS-001 v1.0]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Design Objective & Specialist Routing
@@ -38,3 +45,13 @@ handoff:
 
 - **Handoff Package Links:** [Tokens, prompts, wireframes, or Figma/Canva references]
 - **Revision Loop Counter:** `Loop 1 of 2` *(escalate to Dorgham if unresolved after Loop 2)*
+
+## Campaign linkage when in scope
+| Concept version | Asset ID | Visual or motion owner | Invariant | Channel adaptation | Review condition |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Website review when applicable
+| Page ID | Direction version | Responsive evidence | Accessibility gap | Locale verdict | Handoff decision |
+|---|---|---|---|---|---|
+| | | | | | |

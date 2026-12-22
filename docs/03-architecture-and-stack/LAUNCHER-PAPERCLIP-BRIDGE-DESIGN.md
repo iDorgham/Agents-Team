@@ -1,13 +1,17 @@
 # Launcher to Paperclip bridge: design
 
 **Date:** 22 December 2026
-**Status:** approved by the owner, 22 December 2026. Nothing is built. See the [implementation plan](LAUNCHER-PAPERCLIP-BRIDGE-PLAN.md).
+**Status:** owner-approved design with local bridge code and offline tests. Live acceptance remains pending. See the [implementation plan](LAUNCHER-PAPERCLIP-BRIDGE-PLAN.md).
 
 ## Why
 
 The MediaBubble Launcher is the system of record for tasks and approvals. Paperclip runs the agents. The bridge moves work between them so nobody copies it by hand.
 
 ## Goals
+
+The bridge checks the task marker, project and assignee before reusing an issue, collecting a draft or forwarding a revision. It holds duplicate matches and interrupted creates for reconciliation, and refuses pickup from a listing at the 500-issue limit. Revision retries preserve the same comment batch and request ID. The task limit counts new issue attempts by Africa/Cairo date.
+
+Launcher Review means an agent draft is ready for human review. Record required brand review, independent QA and exact human approval separately before delivery.
 
 - A person tags a Launcher task; an agent drafts it; the draft appears on the same task for review.
 - Only a person can mark the task Done.
@@ -58,7 +62,7 @@ The Launcher's current task routes accept any signed-in user for editing, status
 - `enabled`: the off switch.
 - `clients`: Launcher client id to Paperclip project id. Unlisted clients are skipped.
 - `roles`: allowed role slugs, each mapped to a Paperclip agent id (Paperclip only has a fixed set of agent role values, so the slug cannot be looked up there). The pilot lists two or three.
-- `maxNewTasksPerDay`: a spend guard on top of Paperclip budgets.
+- `maxNewTasksPerDay` limits new issue attempts per Cairo calendar day. Track financial limits separately.
 
 Both keys come from environment variables filled by the secrets manager.
 

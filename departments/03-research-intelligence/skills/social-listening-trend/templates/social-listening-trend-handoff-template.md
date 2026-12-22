@@ -10,6 +10,11 @@ handoff:
   approver: "Dorgham"
   approval_required: true
   executor: "none"
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
 ```
 
 # Social Listening & Trend Brief
@@ -32,3 +37,8 @@ handoff:
 - **Separate Interpretations & Hypotheses:**
 - **Limitations & Sensitive / Safety / Legal Flags:**
 - **Open Questions:**
+
+## Campaign linkage when in scope
+| Observation ID | Evidence and date | Audience tension hypothesis | Counterexample | Question for Creative |
+|---|---|---|---|---|
+| | | | | |

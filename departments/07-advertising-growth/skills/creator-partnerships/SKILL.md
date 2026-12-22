@@ -24,7 +24,7 @@ Require the named client/project; approved objective, audience, market, platform
 
 ## Output format
 
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Campaign context and shortlist criteria
 - Candidate table: creator | platform/market | fit evidence | verified metrics | source/date | confidence | risk
 - Partnership brief and clearly labeled **NOT SENT** outreach draft

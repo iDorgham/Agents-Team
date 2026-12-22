@@ -9,6 +9,12 @@ handoff:
   evidence_source_ref: "[Source IDs/links or N/A if not yet available]"
   approver: "[Dorgham / authorized human for the specific action]"
   approval_required: true
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 # Evidence-Led Decision Brief — [Project] / [Deliverable ID]

@@ -33,9 +33,11 @@ Copy `scripts/launcher-bridge.example.json` to `scripts/launcher-bridge.json` (g
 | `launcherUrl` | The Launcher address (https) |
 | `paperclipUrl` | Paperclip on this machine |
 | `companyId` | Paperclip company id |
-| `clients` | Launcher client id to Paperclip project id. Unlisted clients are skipped |
+| `clients` | Launcher client ID to a distinct Paperclip project ID. Unlisted clients are skipped |
 | `roles` | Role slug (as used in the `ai:` tag) to the id of its Paperclip agent. The deploy receipt lists each agent's slug and id |
-| `maxNewTasksPerDay` | Spend guard |
+| `maxNewTasksPerDay` | Nonnegative count of new issue attempts per Africa/Cairo calendar day. Zero pauses new issues. Manage spending separately |
+
+Python needs IANA time zone data for `Africa/Cairo`. Verify it with `python -c "from zoneinfo import ZoneInfo; print(ZoneInfo('Africa/Cairo'))"`. If unavailable, provision the time zone data in the approved runtime before scheduling.
 
 Provide `LAUNCHER_BRIDGE_KEY`, and `PAPERCLIP_API_KEY` if your Paperclip needs one, from the secrets manager. Do not write them into files.
 
@@ -57,7 +59,9 @@ Arguments: run --env-file=<file of op:// references> -- python scripts/launcher_
 Start in:  <this repository>
 ```
 
-State and lock files are kept beside the config. If a run reports a damaged state file, look at it before deleting it; the bridge finds existing Paperclip tasks again by their `launcher-task:<id>` line.
+State and lock files are kept beside the config. Preserve state when investigating damage or an interrupted issue creation. Verify the issue marker, project and assigned agent against the task before resuming. The bridge holds an unconfirmed create for reconciliation and stops new pickup if the project issue listing reaches 500 results. Multiple candidate issues require a human decision.
+
+New issues also carry a `launcher-attempt:<id>` line. Match it to the saved attempt ID to distinguish an interrupted create from an earlier run for the same task.
 
 ## 6. Acceptance checks
 
@@ -66,7 +70,7 @@ Use a test client and harmless text.
 - [ ] A tagged task reaches **Review** with a draft, and one revision round works.
 - [ ] With the bridge key, marking Done, editing, deleting and reading untagged tasks are all refused.
 - [ ] A Contributor cannot mark an `ai:*` task Done or remove its tag.
-- [ ] Deleting the state file and rerunning creates no duplicate.
+- [ ] A single matching issue is recovered in a disposable test setup. An ambiguous lookup or unconfirmed create is held for reconciliation.
 - [ ] Two clients' test tasks land in their own projects.
 - [ ] Setting `enabled` to `false` stops all changes.
 

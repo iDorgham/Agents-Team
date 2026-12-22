@@ -9,8 +9,15 @@ handoff:
   next_owner: "studio-orchestrator"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | executed | blocked
   evidence_packet_ref: "[Link/ID to Research or Search Evidence Packet]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Objective & Approved Scope
@@ -46,3 +53,8 @@ handoff:
 - **Risks & Mitigations:** [Brand conflict, rights gap, timeline risk]
 - **Review Sequence:** Department Managers → `brand-compliance-guardrail` → `independent-qa-reviewer` (max 2 revision loops before escalating to Dorgham) → Dorgham exact approval.
 - **Decisions Needed from Dorgham:** [Numbered list]
+
+## Concept decision
+- Exploration or refinement record, chosen concept ID and version
+- Human selection reference or pending decision
+- Design and copy constraints that must survive adaptation

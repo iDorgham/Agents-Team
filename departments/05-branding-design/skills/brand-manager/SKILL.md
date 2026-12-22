@@ -36,7 +36,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/brand-manager-template.md)
 Use the structured Markdown template below (also stored in `templates/brand-manager-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Brand Guidance & Approved Claim Ledger — [Client]
 
 ```yaml
@@ -48,8 +48,15 @@ handoff:
   next_owner: "creative-brand-director"
   status: "proposed" # draft | proposed | in_review | needs_changes | approved | blocked
   source_authority: "[Client brand doc vX.Y + date]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Positioning & Message Hierarchy
@@ -81,5 +88,4 @@ handoff:
 ## 5. Open Questions & Version Change Log
 - **Unknowns Requiring Client Input:** [List]
 - **Change Log:** `v1.0` — [Date] — [Summary of proposed changes; awaits exact human approval]
-```
-
+````

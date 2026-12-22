@@ -84,3 +84,9 @@ Every new department activation, skill upgrade, or client campaign follows Media
 3. **Backend:** Provision Paperclip + Hermes on the dedicated Proxmox Linux VM (private via Tailscale). Run `bash scripts/install-hermes-toolkit.sh core` for shared Hermes utilities, then run `python3 scripts/deploy-paperclip-departments.py --provider <provider> --model <model-id> --phase foundation,search-pilot --dry-run` followed by live deployment. Keep T3 Code in its own Git worktree.
 4. **Marketing:** Launch Wave 1 (Foundation: Governance + Client Delivery) and Wave 2 (Search Pilot), then activate Wave 3 (Research, Brand/Design, Content/Social) for one real draft-only campaign. Gate Wave 5 (Advertising & Growth) until client permissions, spend caps, and a human media buyer are recorded.
 5. **Delivery:** Execute `archive/legacy-agent-packs/agents/hermes-roster/SMOKE-TESTS.md` (role tests + 4 shared negative security tests), enforce the 2-Loop QA Cap, require Independent QA + Dorgham's exact approval before any external action, and have `ai-workflows-prompt-ops` log token cost and quality metrics after each cycle.
+
+## Changes and support after delivery
+
+Client Delivery records the request and approved baseline in the client project. The functional manager assesses scope, delivery and cost impact. A named human records the decision in Launcher. Apply a new baseline only after approval and handoff acceptance.
+
+Record support issues against the delivered version. Assign an owner, due condition and resolution evidence. Route new scope through change review and escalate urgent or sensitive issues to the human owner. Keep review evidence and draft communication in the same client project. Use the [change request](../../departments/02-client-delivery/skills/client-delivery-manager/templates/change-request-template.md) and [support follow-up](../../departments/02-client-delivery/skills/client-delivery-manager/templates/support-follow-up-template.md) forms.

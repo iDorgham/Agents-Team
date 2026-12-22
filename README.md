@@ -206,7 +206,7 @@ Everything in this section is optional for non-developers. Run these only with a
 py -3 scripts/deploy-paperclip-departments.py --provider <provider> --model <model-id> --phase all --dry-run --state-file "$env:TEMP\offline-check.json"
 ```
 
-Expected result: 38 agents, unique names, and `complete: true` in the receipt.
+Expect 38 unique agent slugs and `complete: true` in the receipt. Synthetic provider and model names work for this offline check. It cannot verify availability, pricing or access.
 
 **Read-only check against a live system (reads only; writes are simulated):**
 

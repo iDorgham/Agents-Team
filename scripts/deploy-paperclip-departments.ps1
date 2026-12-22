@@ -51,8 +51,8 @@ $Model = $Model.Trim()
 if ([string]::IsNullOrWhiteSpace($Provider) -or $Provider.ToLowerInvariant() -eq "auto") {
     throw "-Provider is required and must name a provider. 'auto' is not accepted."
 }
-if ([string]::IsNullOrWhiteSpace($Model)) {
-    throw "-Model is required and must name a model ID."
+if ([string]::IsNullOrWhiteSpace($Model) -or $Model.ToLowerInvariant() -eq "auto") {
+    throw "-Model is required and must name a model ID. 'auto' is not accepted."
 }
 
 # A live deployment must be requested explicitly. Dry runs never need -Apply.

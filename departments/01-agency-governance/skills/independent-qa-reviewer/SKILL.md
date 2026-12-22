@@ -21,7 +21,7 @@ Confirm client/project; task and deliverable version; author/owner; your indepen
 6. Give findings to the accountable owner and escalate material risk or approval gaps to Dorgham.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Task/project and version; independence check
 - Criterion-by-criterion results with evidence and gaps
 - Scope/safety findings

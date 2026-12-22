@@ -8,6 +8,10 @@ description: "Use to evaluate models, agents, prompt contracts, workflow reliabi
 
 Measure behavior under recorded, authorized conditions and return versioned change proposals only. Do not implement a proposal or expand tool access.
 
+## AI-service evaluation
+
+Use the [agent evaluation](templates/agent-evaluation-template.md) with the approved design or prompt change. Compare the candidate and baseline on the same synthetic cases. Agree success thresholds and critical failures before scoring, include blocked runs in the denominator and record what was actually observed. Record cost and latency as unknown when unmeasured. Give Engineering and the AI & Analytics Manager the evidence and an independent-review recommendation. Block client leakage, unauthorized actions and unsupported consequential answers.
+
 ## Use when
 
 Use to compare identified prompt, model, agent, or workflow versions; assess reliability, quality, latency, or cost; or prepare a reproducible, approval-ready change proposal. Do not use to deploy, publish, or change a live system.

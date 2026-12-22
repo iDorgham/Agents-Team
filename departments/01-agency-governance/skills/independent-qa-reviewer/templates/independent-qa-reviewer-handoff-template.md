@@ -10,6 +10,11 @@ handoff:
   approver: "Dorgham"
   approval_required: true
   executor: "none"
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
 ```
 
 # Independent QA Review Report

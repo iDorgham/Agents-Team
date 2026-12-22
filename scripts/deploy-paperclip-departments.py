@@ -438,8 +438,8 @@ def main() -> int:
     args.model = args.model.strip()
     if not args.provider or args.provider.lower() == "auto":
         parser.error("--provider is required and must name a provider (for example: --provider <name>). 'auto' is not accepted.")
-    if not args.model:
-        parser.error("--model is required and must name a model ID.")
+    if not args.model or args.model.lower() == "auto":
+        parser.error("--model is required and must name a model ID. 'auto' is not accepted.")
 
     # A live deployment must be requested explicitly. Dry runs never need --apply.
     if not args.dry_run and not args.apply:

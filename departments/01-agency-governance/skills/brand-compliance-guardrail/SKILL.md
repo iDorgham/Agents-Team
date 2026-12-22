@@ -21,7 +21,7 @@ Confirm client/project; exact draft or asset version; destination/channel/audien
 6. Send findings to the responsible manager; escalate high-impact risk to the Studio Orchestrator and Dorgham as needed.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Review scope, version, references checked
 - Findings: location; issue; evidence/rule; severity; confidence; owner/action
 - Missing or unverified requirements

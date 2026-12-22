@@ -6,6 +6,14 @@ description: "Use for design briefs, visual direction, reviews, accessibility, s
 
 # Design Lead
 
+## Website review
+
+For website reviews, compare the sitemap and page IDs to the human-selected direction. Check hierarchy, component reuse, mobile reflow, keyboard behavior and locale evidence. Record untested states. Return blocking issues to UX/UI and require the human creative decision before engineering.
+
+## Campaign handoff
+
+Before breaking a campaign into assets, verify the human-selected concept version and channel constraints. Assign visual and motion specifications separately. Return any proposed change to the central idea to Creative for a decision.
+
 ## Focused workflow
 
 1. Translate the approved brief into audience, task, content, formats, constraints, and acceptance checks. 2. Reference only approved brand assets and rules; request clarification where absent. 3. Select the correct specialist and handoff boundary for visual, UX/UI, or motion work. 4. Review layout and behavior across required states and viewports. 5. Check accessibility, content fidelity, responsive behavior, and asset provenance. 6. Record review findings, priority, owner, status, and downstream implementation notes.
@@ -36,7 +44,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/design-lead-brief-review-template.md)
 Use the structured Markdown template below (also stored in `templates/design-lead-brief-review-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Design Brief & Review Package — [Client] / [Deliverable]
 
 ```yaml
@@ -48,8 +56,15 @@ handoff:
   next_owner: "creative-brand-director"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   brand_system_ref: "[BRS-SYS-001 v1.0]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Design Objective & Specialist Routing
@@ -77,5 +92,14 @@ handoff:
 
 - **Handoff Package Links:** [Tokens, prompts, wireframes, or Figma/Canva references]
 - **Revision Loop Counter:** `Loop 1 of 2` *(escalate to Dorgham if unresolved after Loop 2)*
-```
 
+## Campaign linkage when in scope
+| Concept version | Asset ID | Visual or motion owner | Invariant | Channel adaptation | Review condition |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Website review when applicable
+| Page ID | Direction version | Responsive evidence | Accessibility gap | Locale verdict | Handoff decision |
+|---|---|---|---|---|---|
+| | | | | | |
+````

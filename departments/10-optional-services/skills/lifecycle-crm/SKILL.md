@@ -41,3 +41,7 @@ Check consent separately by channel; ensure opt-out and suppression paths are ex
 ## Stop and escalate
 
 Stop for missing or conflicting consent, authorization, opt-out, channel, jurisdiction, data-minimization, or sender rules; any sensitive segment or exposed personal data; or any request to send, schedule, enroll, export a list, or activate an automation. Escalate to Studio Orchestrator and privacy/legal owner. Never operate the CRM or send externally.
+
+## Standard Output Template
+
+Use the [role handoff](templates/lifecycle-crm-handoff-template.md) for each deliverable. Complete the header and the output requirements above. Mark missing evidence and escalate unresolved scope or approval before proceeding.

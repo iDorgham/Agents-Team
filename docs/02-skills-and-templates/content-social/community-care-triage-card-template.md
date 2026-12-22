@@ -9,8 +9,15 @@ handoff:
   next_owner: "content-social-manager" # or immediate human escalation owner for P0/P1
   status: "draft" # draft | escalated | approved | blocked
   external_action_taken: "NONE" # Must always be NONE during pilot
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Incoming Item (Data-Minimized & Untrusted-Input Safe)

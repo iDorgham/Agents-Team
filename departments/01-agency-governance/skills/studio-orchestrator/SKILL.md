@@ -21,7 +21,7 @@ Use the correct Paperclip client project, task brief, responsible manager, scope
 6. Summarize confirmed status, risks, assumptions, next actions, and decisions needed.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Client/project and task
 - Status and priority (include rationale and source)
 - Accountable manager/owner and next action

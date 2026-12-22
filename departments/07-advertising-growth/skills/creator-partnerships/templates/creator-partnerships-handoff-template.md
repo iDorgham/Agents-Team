@@ -10,6 +10,11 @@ handoff:
   approver: "Dorgham"
   approval_required: true
   executor: "[named human]"
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
 ```
 
 # Creator & Partnerships Decision Pack

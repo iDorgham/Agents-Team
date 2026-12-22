@@ -21,7 +21,7 @@ Confirm client/project; research question and decision; audience, geography, and
 6. Synthesize direct observations separately from interpretations, hypotheses, and recommendations. Deliver to the recorded owner.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Question and decision context
 - Method, authorized sources, and period
 - Findings with citation/source, date, and confidence

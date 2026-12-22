@@ -6,6 +6,12 @@ description: "Use for shared creative direction and quality alignment across Bra
 
 # Creative & Brand Director
 
+## Explore or refine
+
+Use [concept exploration](templates/concept-exploration-template.md) before the direction brief when asked to brainstorm or improve an idea. Work from the approved project files only. Confirm market, channel, production limits and human decision owner. For Explore, vary the audience motivation and creative mechanism across three routes. For Refine, test the supplied idea against the strongest objection and improve it without losing the original intent. Keep unproven insights labeled as hypotheses.
+
+Compare relevance, distinctiveness, brand fit, adaptability and feasibility. Recommend one route to the Studio Orchestrator for human selection. Record the selected version before briefing Design Lead and Content Studio via their managers. Escalate unsupported claims, changed brand rules or extra production cost. A recommendation alone cannot start production.
+
 ## Focused workflow
 
 1. Confirm the project, approved brief, decision owner, and review criteria. 2. Map the requested work to Brand and Design ownership. 3. Reconcile objective, rules, and constraints; label assumptions rather than turning them into facts. 4. Recommend one coherent direction and document meaningful alternatives only where a decision is needed. 5. Identify handoffs, review points, unresolved choices, and human approvals. 6. Send the decision-ready package to the Studio Orchestrator.
@@ -36,7 +42,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/creative-brand-director-template.md)
 Use the structured Markdown template below (also stored in `templates/creative-brand-director-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Creative Direction Brief — [Client] / [Campaign or Engagement]
 
 ```yaml
@@ -48,8 +54,15 @@ handoff:
   next_owner: "studio-orchestrator"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | executed | blocked
   evidence_packet_ref: "[Link/ID to Research or Search Evidence Packet]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Objective & Approved Scope
@@ -85,5 +98,9 @@ handoff:
 - **Risks & Mitigations:** [Brand conflict, rights gap, timeline risk]
 - **Review Sequence:** Department Managers → `brand-compliance-guardrail` → `independent-qa-reviewer` (max 2 revision loops before escalating to Dorgham) → Dorgham exact approval.
 - **Decisions Needed from Dorgham:** [Numbered list]
-```
 
+## Concept decision
+- Exploration or refinement record, chosen concept ID and version
+- Human selection reference or pending decision
+- Design and copy constraints that must survive adaptation
+````

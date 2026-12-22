@@ -9,6 +9,12 @@ handoff:
   evidence_source_ref: "[authorized artifact, test set, run log, or report ref + date]"
   approver: "[designated human approver]"
   approval_required: true
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 # Prompt / Model / Workflow Evaluation Handoff
@@ -127,3 +133,6 @@ handoff:
 | | | |
 
 Handoff note: [ ]
+
+## Evaluation decision
+Attach case set and design versions, threshold outcomes, reviewer and release blocker or next action.

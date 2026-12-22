@@ -11,6 +11,12 @@ handoff:
   evidence_source_ref: "[Build / commit / ticket / test-run / evidence index]"
   approver: "[Named human approver / release owner]"
   approval_required: true
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Scope, Independence & Change / Build

@@ -6,6 +6,10 @@ description: "Use to prepare social queues, cross-posting, regional/language var
 
 # Social Publishing & Calendar Bot
 
+## Campaign handoff
+
+Match every queue item to one campaign asset and reviewed version. Check chronology, destination, locale, time zone and UTM values against the brief without opening links. Mark live validation untested. Stop mismatched versions and return them to Content.
+
 ## Focused workflow
 
 1. Confirm project, authorized accounts/operations, and whether work is draft-only. 2. Validate each post’s copy, creative reference, audience, destination, timing, locale, and reviewer. 3. Apply approved cross-post rules and authorized language adaptations. 4. Construct UTMs only from provided campaign values and verify links against the supplied destination. 5. Return a queue with missing fields clearly marked. 6. Stop before any live scheduling or publication unless exact human approval specifies content, account, audience, timing, and operation.
@@ -36,7 +40,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/social-publishing-queue-utm-template.md)
 Use the structured Markdown template below (also stored in `templates/social-publishing-queue-utm-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Social Publishing Queue & UTM Hygiene Packet — `DRAFT QUEUE (NOT SCHEDULED LIVE)`
 
 ```yaml
@@ -48,8 +52,15 @@ handoff:
   next_owner: "content-social-manager"
   status: "proposed" # draft | proposed | in_review | needs_changes | approved | blocked
   mode: "draft-only" # NEVER live-schedule without exact human approval
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Authorized Account & Permission Scope
@@ -59,7 +70,7 @@ handoff:
 ## 2. Draft Publishing Queue Table
 | Queue ID | Channel & Handle | Locale | Audience / Geo | Proposed Date, Time & TZ | Approved Copy Ref | Approved Asset Ref (`AST-*`) | Reviewer | Approval State | Missing Fields |
 |---|---|---|---|---|---|---|---|---|---|
-| `Q-01` | | `en-US` | | `YYYY-MM-DD HH:MM UTC+2` | `CSS-DRF-001 v1.0` | `AST-001 v1.0` | `independent-qa-reviewer` | `unapproved` | |
+| `Q-01` | | `en-US` | | `YYYY-MM-DD HH:MM Africa/Cairo` | `CSS-DRF-001 v1.0` | `AST-001 v1.0` | `independent-qa-reviewer` | `unapproved` | |
 
 ## 3. UTM Builder & Link Hygiene Verification
 **Rule:** Construct UTMs strictly from client/manager-supplied campaign values. Lowercase, hyphen-separated, no spaces or PII.
@@ -76,5 +87,9 @@ handoff:
 - **Exact Artifact Version:** `SPC-QUE-001 v1.0`
 - **Human Approver:** Dorgham (`[ ] Approved` / `[ ] Needs Changes`)
 - **Named Human Executor (Pilot):** [Name]
-```
 
+## Campaign linkage when in scope
+| Asset ID | Queue ID | Approved version | Due condition | Tracking check | Blocker |
+|---|---|---|---|---|---|
+| | | | | | |
+````

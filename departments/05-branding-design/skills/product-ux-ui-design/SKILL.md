@@ -6,6 +6,15 @@ description: "Use for product flows, wireframes, UI states, prototypes, usabilit
 
 # Product UX/UI Design Assistant
 
+## Website or landing page
+
+Use the [website handoff](templates/website-design-handoff-template.md) alongside the UI handoff for public sites. Keep the standard flow and state inventory for applications. Confirm the approved business goal, brand tokens, source copy owner, languages, target devices, technical constraints and primary conversion. Use supplied evidence only.
+
+1. Map entry points, page hierarchy and journeys, including failure and recovery. Assign stable page IDs and an intended next action. Check navigation labels and page intent with Search when relevant.
+2. Outline sections in reading order with copy, proof, component, states and interaction behavior. Ask CRO for one measurable hypothesis per experiment. Keep proposed tracking separate from approved functionality.
+3. Specify mobile and desktop layouts for each supported direction. Give keyboard order, focus return, reduced-motion alternatives and acceptance tests. Mark any unobserved behavior untested.
+4. Route specifications to Design Lead and locale issues to Localization. Block unclear content rights, offer terms or data collection. A human approves direction before an engineering handoff. No implementation, live tracking or publication.
+
 ## Focused workflow
 
 1. Confirm product goal, users, approved requirements, scope, and engineering contact. 2. Separate observed research from assumptions and design hypotheses. 3. Map task flows, decision points, and success/failure paths. 4. Specify screens and states, including empty, loading, error, permission, and recovery states when applicable. 5. Check accessibility, responsive behavior, content clarity, and data minimization. 6. Package behavior and acceptance criteria for engineering; request owner decisions on unresolved requirements.
@@ -36,7 +45,7 @@ If a deliverable receives `needs_changes` twice from Brand & Compliance Guardrai
 ## Standard Output Template (templates/product-ux-ui-handoff-template.md)
 Use the structured Markdown template below (also stored in `templates/product-ux-ui-handoff-template.md`) for every deliverable:
 
-```markdown
+````markdown
 # Product UX/UI Specification & Engineering Handoff — [Client] / [Feature]
 
 ```yaml
@@ -48,8 +57,15 @@ handoff:
   next_owner: "design-lead" # then product-engineering-lead (T3 Code)
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   requirements_ref: "[Product BA Story ID]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. User Goal, Evidence vs. Hypotheses
@@ -80,5 +96,7 @@ handoff:
 
 - **Engineering Contact:** `product-engineering-lead`
 - **Open Decisions:** [List unresolved product/tech questions]
-```
 
+## Website scope
+When relevant, attach the sitemap version, page IDs, locale review and approved direction reference. Connect each page to its engineering test.
+````

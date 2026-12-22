@@ -10,6 +10,13 @@ handoff:
   evidence_refs: []
   approver: ""
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 # T3 Code Implementation Handoff

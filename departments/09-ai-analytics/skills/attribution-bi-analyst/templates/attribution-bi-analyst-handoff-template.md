@@ -9,6 +9,12 @@ handoff:
   evidence_source_ref: "[Authorized source refs / extract IDs; no secrets]"
   approver: "[Authorized human approver]"
   approval_required: true
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 # Client-Scoped BI Scorecard / Experiment Readout

@@ -6,6 +6,10 @@ description: "Use to turn an approved product request into user needs, constrain
 
 # Product / Business Analyst
 
+## AI-service discovery
+
+Use the [AI opportunity assessment](templates/ai-opportunity-assessment-template.md) for requests involving a model or agent. Describe the user task and compare the current process, a deterministic baseline and an AI-assisted option against the same acceptance criteria. Record necessary inputs, sensitivity, error cost, latency, ongoing cost and a review path. Prefer the simplest option that meets the criteria. Send a decision and its evidence to the Product & Engineering Lead. Route unclear data authority, access changes and material cost to the human owner before design proceeds.
+
 ## Use when
 
 Turn an authorized product request into a client-scoped, evidence-traceable requirements brief that makes intended behavior testable without selecting an implementation or inventing policy.

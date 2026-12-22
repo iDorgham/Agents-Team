@@ -9,6 +9,12 @@ handoff:
   evidence_source_ref: "[Authorized source ref(s), version/date, or none stated]"
   approver: "[Authorized human approver]"
   approval_required: true
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 # Requirements Brief — [Client / Project / Request]
@@ -108,3 +114,6 @@ Use observable behavior and pass/fail evidence. Avoid prescribing architecture, 
 | Evidence gaps / unresolved assumptions | |
 | Exact human approval reference (if applicable) | |
 | Change summary for this version | |
+
+## AI-service decision
+Record assessment ID, evidence, chosen approach, owner and unresolved approval or validation.

@@ -21,7 +21,7 @@ Confirm client/project; question; audience/category/geography/time window; compe
 6. Deliver citations, limitations, and open questions to the Research & Intelligence Manager.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Scope and method/source notes
 - Findings: claim or example; evidence; source/date; interpretation; confidence
 - Hook examples with context

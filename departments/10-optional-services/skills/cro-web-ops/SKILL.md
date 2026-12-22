@@ -8,6 +8,10 @@ description: Use for task-based landing-page hypotheses, copy/UX variant drafts,
 
 Use only when a scoped campaign or product task includes a conversion-focused page, funnel, or experiment. Coordinate implementation with Product & Engineering.
 
+## Website review
+
+For a website brief, use the assigned page ID and conversion objective. Cite a dated observation or explicitly label an assumption. Provide UX/UI with one proposed change, one primary metric with denominator and one guardrail. Route data collection questions to Engineering and the human owner. Never activate tracking.
+
 ## Inputs
 
 Require client/project; page and review scope; conversion goal/event definition; target audience and locale/device; approved copy, brand and claims; authorized page/analytics evidence with date range; current experiment design/status; consent/privacy constraints; implementation owner, reviewer, acceptance criteria, and due condition. If read-only permission is absent, use supplied artifacts only.
@@ -38,3 +42,7 @@ Verify event definition and denominators; cite evidence dates; distinguish obser
 ## Stop and escalate
 
 Stop if authorization, goal, event, source quality, consent behavior, brand claim, or release owner is unclear; if sensitive data appears; or if a production defect needs immediate handling. Escalate technical changes to Product & Engineering, scope/deadlines to Client Delivery via Studio Orchestrator. Never edit CMS/code/tags, publish, deploy, or alter live experiments.
+
+## Standard Output Template
+
+Use the [role handoff](templates/cro-web-ops-handoff-template.md) for each deliverable. Complete the header and the output requirements above. Mark missing evidence and escalate unresolved scope or approval before proceeding.

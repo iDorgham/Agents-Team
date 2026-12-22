@@ -8,6 +8,12 @@ description: Use for scoped language/dialect, locale, RTL, and cultural adaptati
 
 Adapt approved content for a named language/locale and channel. Preserve intent and claims; route uncertain cultural or legal details to a human/local reviewer.
 
+## Arabic and bilingual review
+
+Use [Arabic and RTL QA](templates/arabic-rtl-qa-template.md) for Arabic copy or mixed-direction layouts. Confirm the approved register, market, glossary, protected offer and source version first. Never assume Egyptian Arabic from the country alone. Preserve approved brand spellings and product identifiers.
+
+Compare meaning and conditions first, then tone and clarity, then layout. Inspect only supplied text, designs and authorized screenshots. Distinguish predicted issues from observed clipping or ordering. Route copy to Content, layout to Design Lead and implementation issues to Engineering. Stop changed meaning, price, legal text or ambiguous dialect for a qualified human decision. Retest the corrected version before handoff.
+
 ## Inputs
 
 Require client/project; source copy and version; target language, dialect, market, audience, purpose, and channel; approved glossary and voice; protected claims/mandatory text; length/layout limits; units/date/currency conventions; RTL/interface constraints; prohibited terms/topics; local reviewer, output format, and due condition. Do not infer the target locale or silently invent terminology.
@@ -38,3 +44,7 @@ Verify terminology consistency, complete meaning transfer, claim strength, offer
 ## Stop and escalate
 
 Stop when source version, target locale, approved claims/glossary, or audience is unclear; when a material ambiguity changes meaning; or when cultural, legal, regulated, safety, or sensitive-content expertise is needed. Escalate to Studio Orchestrator, brand owner, Product & Engineering, or qualified local/legal reviewer as appropriate. Never publish, send, change shared brand rules, modify production, or claim final approval.
+
+## Standard Output Template
+
+Use the [role handoff](templates/localization-handoff-template.md) for each deliverable. Complete the header and the output requirements above. Mark missing evidence and escalate unresolved scope or approval before proceeding.

@@ -64,6 +64,15 @@ class ConfigTests(unittest.TestCase):
             with self.assertRaises(bridge.BridgeError):
                 self.load(paperclipUrl=url)
 
+    def test_invalid_settings_are_rejected(self):
+        for overrides in ({"enabled": "false"}, {"maxNewTasksPerDay": True},
+                          {"maxNewTasksPerDay": -1}, {"roles": ["writer"]},
+                          {"clients": {"one": "shared", "two": "shared"}},
+                          {"launcherUrl": "https://user@example.com"},
+                          {"companyId": "co/other"}):
+            with self.subTest(overrides=overrides), self.assertRaises(bridge.BridgeError):
+                self.load(**overrides)
+
 
 class ClientTests(unittest.TestCase):
     def capture(self, call, reply):
@@ -328,6 +337,71 @@ class DraftTests(unittest.TestCase):
 
 
 class ReviewFindingTests(unittest.TestCase):
+    def test_assignment_changes_block_draft_and_revision_transfers(self):
+        for phase in ("working", "submitted"):
+            for changed in ({"projectId": "other"}, {"assigneeAgentId": "other"}, {"description": "unrelated"}):
+                with self.subTest(phase=phase, changed=changed):
+                    launcher = FakeLauncher(task("In Progress", comments=[note("revision", "2")]))
+                    paperclip = FakePaperclip([{**issue("done"), **changed}], [reply("c1", "draft", "1")])
+                    state, actions = run(launcher, paperclip, entry(phase))
+                    self.assertEqual((launcher.writes, paperclip.writes), ([], []))
+                    self.assertEqual(state["tasks"]["t1"]["phase"], "stopped")
+                    self.assertIn("identity", actions[0])
+
+    def test_unsafe_recovery_does_not_create_or_claim(self):
+        for issues in ([issue(), issue(iid="second")], [{**issue(), "assigneeAgentId": "wrong"}],
+                       [issue(iid=f"i{i}", marker=f"other-{i}") for i in range(500)]):
+            launcher, paperclip = FakeLauncher(task()), FakePaperclip(issues)
+            _, actions = run(launcher, paperclip)
+            self.assertEqual((launcher.writes, paperclip.writes), ([], []))
+            self.assertTrue(actions[0].startswith("error"))
+
+    def test_unconfirmed_create_stays_pending_without_replaying(self):
+        state = entry("creating")
+        launcher, paperclip = FakeLauncher(task()), FakePaperclip()
+        for _ in range(2):
+            run(launcher, paperclip, state)
+        self.assertEqual(state["tasks"]["t1"]["phase"], "creating")
+        self.assertEqual((launcher.writes, paperclip.writes), ([], []))
+
+    def test_two_clients_route_to_distinct_projects(self):
+        launcher = FakeLauncher(task(), task(tid="t2", client="client-2"))
+        paperclip = FakePaperclip()
+        run(launcher, paperclip, clients={"client-1": "project-1", "client-2": "project-2"})
+        self.assertEqual([body["projectId"] for _, body in paperclip.writes], ["project-1", "project-2"])
+
+    def test_changed_role_on_pending_create_leaves_both_systems_untouched(self):
+        state = entry("creating")
+        state["tasks"]["t1"].update(role="writer", agentId="agent-1")
+        launcher = FakeLauncher(task(tags=("ai:other",)))
+        paperclip = FakePaperclip([issue()])
+        _, actions = run(launcher, paperclip, state, roles={"writer": "agent-1", "other": "agent-2"})
+        self.assertEqual((launcher.writes, paperclip.writes), ([], []))
+        self.assertIn("assignment identity changed", actions[0])
+
+    def test_daily_limit_uses_cairo_midnight_in_winter_and_summer(self):
+        for month, hour in ((1, 22), (7, 21)):
+            midnight = bridge.datetime.datetime(2026, month, 1, hour, tzinfo=bridge.datetime.timezone.utc)
+            self.assertEqual(bridge.cairo_day(midnight), f"2026-{month:02}-02")
+            self.assertEqual(bridge.cairo_day(midnight - bridge.datetime.timedelta(seconds=1)),
+                             f"2026-{month:02}-01")
+
+    def test_retry_preserves_revision_batch_when_more_comments_arrive(self):
+        class Interrupted(FakePaperclip):
+            def add_comment(self, *args):
+                super().add_comment(*args)
+                raise bridge.BridgeError("reply lost")
+
+        state = entry("submitted")
+        launcher = FakeLauncher(task("In Progress", comments=[note("first", "2")]))
+        first = Interrupted([issue("done")])
+        run(launcher, first, state)
+        launcher.list[0]["comments"].append(note("later", "3"))
+        second = FakePaperclip([issue("todo")])
+        run(launcher, second, state)
+        self.assertEqual(first.writes[-1], second.writes[-1])
+        self.assertEqual(state["tasks"]["t1"]["sent"], ["2"])
+
     def test_long_description_keeps_the_marker_first(self):
         paperclip = FakePaperclip()
         run(FakeLauncher({**task(), "description": "x" * 5000}), paperclip)
@@ -342,7 +416,16 @@ class ReviewFindingTests(unittest.TestCase):
 
         state, _ = run(FakeLauncher(task()), Crashing(), save=lambda s: saved.append(json.dumps(s)))
         self.assertEqual(json.loads(saved[0])["tasks"]["t1"]["phase"], "creating")
-        paperclip = FakePaperclip([issue("done")])
+        old = issue("done", iid="old")
+        fresh = issue("done")
+        launcher = FakeLauncher(task())
+        paperclip = FakePaperclip([old])
+        run(launcher, paperclip, state)
+        self.assertEqual((launcher.writes, paperclip.writes), ([], []))
+        self.assertEqual(state["tasks"]["t1"]["phase"], "creating")
+
+        fresh["description"] += "\nlauncher-attempt:" + state["tasks"]["t1"]["attemptId"]
+        paperclip = FakePaperclip([old, fresh])
         state, _ = run(FakeLauncher(task()), paperclip, state)
         self.assertEqual(paperclip.writes, [])
         self.assertEqual(state["tasks"]["t1"]["issueId"], "iss-1")

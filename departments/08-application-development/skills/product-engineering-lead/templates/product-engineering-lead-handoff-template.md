@@ -12,6 +12,13 @@ handoff:
   evidence_refs: [] # Cite exact test/review/evidence references; [] if none supplied
   approver: "[Named human release authority]"
   approval_required: true
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Decision summary

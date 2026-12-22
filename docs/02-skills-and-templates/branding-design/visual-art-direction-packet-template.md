@@ -9,8 +9,19 @@ handoff:
   next_owner: "design-lead"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   brand_system_ref: "[BRS-SYS-001 v1.0]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  provider: "[pinned provider; required before any paid run]"
+  model_id: "[pinned model ID; required before any paid run]"
+  approval_id: "[named human approval ID, or none]"
+  likeness_present: false  # must stay false in the pilot
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Visual Concept & Moodboard Description
@@ -35,5 +46,9 @@ handoff:
 
 ## 4. Rights, Brand Safety & Handoff Notes
 - **Reference / Likeness / Asset Rights:** [Verified / Needs human clearance]
+- **rights_status per source:** `cleared` | `needs_license` | `illustrative_only` (one row per reference or asset, with an evidence reference).
 - **Misrepresentation Check:** Confirm visual does not imply unapproved product claims or real-person endorsement.
 - **Downstream Layout & Review Owner:** `design-lead` → human production operator.
+
+## Production preparation
+Record packet version, fixed product details, crop checks and any blocked reference IDs. Include approval evidence separately from the prompt.

@@ -6,6 +6,10 @@ description: "Use when summarizing authorized mentions, recurring objections, fo
 
 # Social Listening & Trend workflow
 
+## Campaign handoff
+
+For creative discovery, group authorized observations by audience tension. Give Research a dated, de-identified evidence card for Creative. Include counterexamples and sample limits. Never infer market prevalence from a small sample.
+
 ## Use this skill for
 A source- and date-labeled listening brief based on project-authorized material. Do not use it to contact people, speak for a client, or treat interpretation as measured fact.
 
@@ -21,7 +25,7 @@ Confirm client/project; question; authorized channels/sources; market and langua
 6. Send the brief and sensitive-item flags to the Research & Intelligence Manager.
 
 ## Output format
-Begin with a YAML handoff header (`client_project`, `deliverable_id`, `version`, `owner`, `next_owner`, `status`, `evidence_source_ref`, `approver`, `approval_required`, `executor`) and include:
+Complete the full YAML handoff header in the template and include:
 - Scope, dates, sources/channels, and coverage method
 - Observations with source/date/count when supplied
 - Recurring objections and format/cultural signals

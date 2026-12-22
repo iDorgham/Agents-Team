@@ -9,8 +9,19 @@ handoff:
   next_owner: "design-lead"
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   script_ref: "[Content & Script Studio Draft ID]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
+  provider: "[pinned provider; required before any paid run]"
+  model_id: "[pinned model ID; required before any paid run]"
+  approval_id: "[named human approval ID, or none]"
+  likeness_present: false  # must stay false in the pilot
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Video Overview & Technical Delivery Settings
@@ -38,3 +49,8 @@ handoff:
 
 - **Claim Alignment Check:** Confirm visuals do not imply unverified results.
 - **Execution Gate:** Spec only — requires exact human approval before paid generation, rendering spend, or publication.
+- **rights_status per source:** `cleared` | `needs_license` | `illustrative_only` (one row per reference or asset, with an evidence reference).
+- **Likeness and voice:** `likeness_present` must be false in the pilot; voice or avatar work needs a consent record first.
+
+## Shot list reference
+Record script version, frame IDs, timing total, continuity review and rights blockers. Any narration or voice direction is out of pilot scope.

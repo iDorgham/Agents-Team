@@ -38,3 +38,7 @@ Recheck arithmetic, comparison periods, denominator consistency, currency, time 
 ## Stop and escalate
 
 Stop for missing authorization, unclear client/project, absent cap or objective, incompatible metrics, stale/incomplete data, exposed secrets, cross-client information, or privacy/legal/platform concerns. Escalate suspected overspend to the manager promptly. Never correct the account, spend, launch/pause campaigns, contact platforms, or send anything externally.
+
+## Standard Output Template
+
+Use the [role handoff](templates/paid-media-ad-ops-handoff-template.md) for each deliverable. Complete the header and the output requirements above. Mark missing evidence and escalate unresolved scope or approval before proceeding.

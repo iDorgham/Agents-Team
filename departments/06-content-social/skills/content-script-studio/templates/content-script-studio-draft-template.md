@@ -10,12 +10,19 @@ handoff:
   status: "draft" # draft | proposed | in_review | needs_changes | approved | blocked
   calendar_ref: "[CNT-01]"
   brand_guide_ref: "[BRM-GUIDE-001 v1.0]"
-  approval_owner: "Dorgham"
+  approver: "Dorgham"
   approval_required: true
   provider: "[pinned provider; required before any paid run]"
   model_id: "[pinned model ID; required before any paid run]"
   approval_id: "[named human approval ID, or none]"
   likeness_present: false  # must stay false in the pilot
+  evidence_source_ref: ""
+  scope: ""
+  assumptions: []
+  dependencies: []
+  due_condition: ""
+  acceptance_criteria: []
+  executor: ""
 ```
 
 ## 1. Brief & Platform Specification
@@ -53,3 +60,13 @@ handoff:
 - [ ] Zero invented testimonials, guarantees, fake urgency, or unsourced stats
 - [ ] Zero AI-slop filler ("in today's fast-paced world", "it's not X, it's Y", forced triads)
 - [ ] Marked `DRAFT` and routed to `content-social-manager` (never published directly)
+
+## Campaign linkage when in scope
+| Asset ID | Concept version | Hook variable | Fixed claim ID | Locale reviewer | Visual request |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Storyboard linkage when applicable
+| Beat ID | Seconds | Exact caption | Claim reference | Visual cue and source ID | Motion shot ID | Blocker |
+|---|---|---|---|---|---|---|
+| | | | | | | |

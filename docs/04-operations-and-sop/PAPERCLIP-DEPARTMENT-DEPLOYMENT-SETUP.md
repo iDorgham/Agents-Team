@@ -2,6 +2,8 @@
 
 **Purpose:** initialize MediaBubble's ten department configuration bundles and 38 role agents in Paperclip, using staged, approval-aware deployment. This guide describes setup; it does not create Paperclip records or authorize client-facing actions.
 
+Both deployers trim provider and model names and reject missing, blank or case-insensitive `auto` values before reading inventory or writing a receipt. Offline checks accept synthetic names. Confirm availability, cost and authorization separately before any live use.
+
 ## What the deployment creates
 
 `departments/` is the canonical planning export. Each `department.json` is **not** a direct Paperclip department-import payload. The deployment scripts read the ten bundles, register each role skill in the company's Skills library, and create missing agents with reporting links, role instructions, assigned skill references, least-privilege Hermes toolsets, disabled timer heartbeats, and on-demand wake behavior. The department labels remain in the source configuration and agent capabilities; Paperclip's reporting tree and project/task structure remain the control-plane record.
